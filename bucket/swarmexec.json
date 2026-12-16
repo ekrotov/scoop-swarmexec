@@ -1,12 +1,12 @@
 {
-  "version": "1.35.0",
+  "version": "1.35.1",
   "description": "Exec, logs and port-forward into any container of a Docker Swarm, without SSH",
   "homepage": "https://swarmshell.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ekrotov/swarmexec/releases/download/v1.35.0/swarmexec-windows-amd64.exe#/swarmexec.exe",
-      "hash": "12f1b7b88d34911c52102d46a1754e7247eff96423bbfa6060af8e98a52b06ce"
+      "url": "https://github.com/ekrotov/swarmexec/releases/download/v1.35.1/swarmexec-windows-amd64.exe#/swarmexec.exe",
+      "hash": "0275f18475d93e906ee335852877e13c1e1036f36da83ff4cb48e6acaa2611c8"
     }
   },
   "bin": "swarmexec.exe"
